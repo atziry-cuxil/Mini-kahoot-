@@ -210,6 +210,7 @@ const pregunta3 = new Pregunta('¿Cual es mi mercado?', ['10', '20', '30', '40',
 const pregunta4 = new Pregunta('¿Cual es mi lugar?', ['10', '20', '30', '40', '56'], '10', 10)
 const pregunta5 = new Pregunta('¿Cual es mi comida favorita?', ['10', '20', '30', '40', '56'], '30', 10)
 
+
 const ArregloDePreguntas = [pregunta1, pregunta2, pregunta3, pregunta4, pregunta5]
 let QuizOne;
 
